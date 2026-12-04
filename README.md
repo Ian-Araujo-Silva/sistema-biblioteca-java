@@ -1,4 +1,5 @@
 # 📚 Sistema de Biblioteca (Java)
+[![Testes](https://github.com/Ian-Araujo-Silva/sistema-biblioteca-java/actions/workflows/testes.yml/badge.svg)](https://github.com/Ian-Araujo-Silva/sistema-biblioteca-java/actions/workflows/testes.yml)
 
 Sistema de gerenciamento de biblioteca em Java 21, com acervo, cadastro de leitores, empréstimos, multas e relatórios.
 
